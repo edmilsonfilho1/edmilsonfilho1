@@ -27,8 +27,7 @@ Olá, mundo! Meu nome é Edmilson, desenvolvedor backend e estudante de Ciência
 <br clear="both"/>
 
 ## 📞 Contato
-
-⬇️⬇️⬇️ Para mais informações clique nos cards abaixo, obrigado pela atenção
+Para mais informações clique nos cards abaixo, obrigado pela atenção
 
 <div>
   <a href="mailto:edmilsonbmoraes@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=red" target="_blank"></a>
